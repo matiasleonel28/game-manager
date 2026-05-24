@@ -1,0 +1,7 @@
+fastapi
+sqlalchemy
+aiohttp
+python-dotenv
+pydantic
+howlongtobeatpy
+apscheduler
